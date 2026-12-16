@@ -5,7 +5,8 @@
   "author": {
     "name": "Saif"
   },
-  "homepage": "https://github.com/openai/community-plugins/tree/main/plugins/physical-engineering",
+  "homepage": "https://github.com/moghalsaif/hardware-forge",
+  "repository": "https://github.com/moghalsaif/hardware-forge",
   "license": "Apache-2.0",
   "keywords": [
     "cad",
