@@ -1,0 +1,26 @@
+{
+  "name": "hardware-forge",
+  "version": "0.1.0",
+  "description": "Design parts and assemblies, check fit and motion, and trace changes across CAD, electronics, simulations and test results. A Claude adaptation of Tony Loehr's Apache-2.0 Physical Engineering plugin: build123d CAD, KiCad PCB tools, exact STEP clearance checks, MuJoCo and Isaac Sim diagnostics, BOMs and handoff packages.",
+  "author": {
+    "name": "Saif"
+  },
+  "homepage": "https://github.com/moghalsaif/hardware-forge",
+  "repository": "https://github.com/moghalsaif/hardware-forge",
+  "license": "Apache-2.0",
+  "keywords": [
+    "cad",
+    "engineering",
+    "build123d",
+    "mechanical-design",
+    "kicad",
+    "pcb",
+    "bill-of-materials",
+    "step",
+    "design-verification",
+    "simulation",
+    "mujoco",
+    "isaac-sim"
+  ],
+  "displayName": "Hardware Forge"
+}
