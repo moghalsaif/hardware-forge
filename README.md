@@ -38,7 +38,14 @@ You can build editable Python CAD, measure fit and review simulation results wit
 
 ## Install
 
-Add the `.plugin` bundle in Claude, then start a new chat in a writable project folder. Skills appear as `hardware-forge:engineer-subsystem`, `hardware-forge:verify-engineering-design` and `hardware-forge:prepare-engineering-handoff`.
+In Claude Code, add this repository as a marketplace and install the plugin:
+
+```
+/plugin marketplace add moghalsaif/hardware-forge
+/plugin install hardware-forge@hardware-forge
+```
+
+Or add the `.plugin` bundle in Claude. Then start a new chat in a writable project folder. Skills appear as `hardware-forge:engineer-subsystem`, `hardware-forge:verify-engineering-design` and `hardware-forge:prepare-engineering-handoff`.
 
 [Requirements by task](references/compatibility.md)
 

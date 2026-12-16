@@ -1,0 +1,21 @@
+{
+  "name": "hardware-forge",
+  "owner": {
+    "name": "Saif"
+  },
+  "metadata": {
+    "description": "Hardware Forge: design parts and assemblies, check fit and motion, and trace changes across CAD, electronics, simulations and test results."
+  },
+  "plugins": [
+    {
+      "name": "hardware-forge",
+      "source": "./",
+      "description": "Design parts and assemblies, check fit and motion, and trace changes across CAD, electronics, simulations and test results. Full edition with the build123d CAD, KiCad PCB, STEP clearance and simulation scripts.",
+      "version": "0.1.0",
+      "license": "Apache-2.0",
+      "homepage": "https://github.com/moghalsaif/hardware-forge",
+      "repository": "https://github.com/moghalsaif/hardware-forge",
+      "keywords": ["cad", "engineering", "kicad", "pcb", "simulation"]
+    }
+  ]
+}
